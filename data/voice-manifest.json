@@ -1,0 +1,611 @@
+{
+  "voice": "Microsoft Zira",
+  "sampleRate": 22050,
+  "entries": [
+    {
+      "id": "grammar-001",
+      "text": "I am a student.",
+      "file": "grammar-001.wav"
+    },
+    {
+      "id": "grammar-002",
+      "text": "They are my classmates.",
+      "file": "grammar-002.wav"
+    },
+    {
+      "id": "grammar-003",
+      "text": "She goes to school every day.",
+      "file": "grammar-003.wav"
+    },
+    {
+      "id": "grammar-004",
+      "text": "My brother plays football on Sundays.",
+      "file": "grammar-004.wav"
+    },
+    {
+      "id": "grammar-005",
+      "text": "He doesn't like coffee.",
+      "file": "grammar-005.wav"
+    },
+    {
+      "id": "grammar-006",
+      "text": "Do you speak English?",
+      "file": "grammar-006.wav"
+    },
+    {
+      "id": "grammar-007",
+      "text": "She is an English teacher.",
+      "file": "grammar-007.wav"
+    },
+    {
+      "id": "grammar-008",
+      "text": "There is a cat under the table.",
+      "file": "grammar-008.wav"
+    },
+    {
+      "id": "grammar-009",
+      "text": "I have two children.",
+      "file": "grammar-009.wav"
+    },
+    {
+      "id": "grammar-010",
+      "text": "Those are my shoes over there.",
+      "file": "grammar-010.wav"
+    },
+    {
+      "id": "grammar-011",
+      "text": "This is Anna. Her bag is red.",
+      "file": "grammar-011.wav"
+    },
+    {
+      "id": "grammar-012",
+      "text": "I know Tom. I see him every day.",
+      "file": "grammar-012.wav"
+    },
+    {
+      "id": "grammar-013",
+      "text": "The lesson starts at nine o'clock.",
+      "file": "grammar-013.wav"
+    },
+    {
+      "id": "grammar-014",
+      "text": "My birthday is in July.",
+      "file": "grammar-014.wav"
+    },
+    {
+      "id": "grammar-015",
+      "text": "We have English classes on Mondays.",
+      "file": "grammar-015.wav"
+    },
+    {
+      "id": "grammar-016",
+      "text": "There are three books on the desk.",
+      "file": "grammar-016.wav"
+    },
+    {
+      "id": "grammar-017",
+      "text": "My sister can swim very well.",
+      "file": "grammar-017.wav"
+    },
+    {
+      "id": "grammar-018",
+      "text": "Look! The baby is sleeping.",
+      "file": "grammar-018.wav"
+    },
+    {
+      "id": "grammar-019",
+      "text": "How many apples do you want?",
+      "file": "grammar-019.wav"
+    },
+    {
+      "id": "grammar-020",
+      "text": "Please close the door.",
+      "file": "grammar-020.wav"
+    },
+    {
+      "id": "grammar-021",
+      "text": "We watched a film at the cinema yesterday.",
+      "file": "grammar-021.wav"
+    },
+    {
+      "id": "grammar-022",
+      "text": "She went to London last week.",
+      "file": "grammar-022.wav"
+    },
+    {
+      "id": "grammar-023",
+      "text": "Did you eat breakfast this morning?",
+      "file": "grammar-023.wav"
+    },
+    {
+      "id": "grammar-024",
+      "text": "He didn't come to class yesterday.",
+      "file": "grammar-024.wav"
+    },
+    {
+      "id": "grammar-025",
+      "text": "They were at home last night.",
+      "file": "grammar-025.wav"
+    },
+    {
+      "id": "grammar-026",
+      "text": "My bag is heavier than yours.",
+      "file": "grammar-026.wav"
+    },
+    {
+      "id": "grammar-027",
+      "text": "This is the tallest building in our town.",
+      "file": "grammar-027.wav"
+    },
+    {
+      "id": "grammar-028",
+      "text": "My bike is as fast as yours.",
+      "file": "grammar-028.wav"
+    },
+    {
+      "id": "grammar-029",
+      "text": "She speaks English fluently.",
+      "file": "grammar-029.wav"
+    },
+    {
+      "id": "grammar-030",
+      "text": "How much water is in the bottle?",
+      "file": "grammar-030.wav"
+    },
+    {
+      "id": "grammar-031",
+      "text": "I have a few close friends, so I never feel lonely.",
+      "file": "grammar-031.wav"
+    },
+    {
+      "id": "grammar-032",
+      "text": "Can you give me some information about the course?",
+      "file": "grammar-032.wav"
+    },
+    {
+      "id": "grammar-033",
+      "text": "I think it will rain tomorrow.",
+      "file": "grammar-033.wav"
+    },
+    {
+      "id": "grammar-034",
+      "text": "They are going to buy a new car next month.",
+      "file": "grammar-034.wav"
+    },
+    {
+      "id": "grammar-035",
+      "text": "I enjoy reading books in my free time.",
+      "file": "grammar-035.wav"
+    },
+    {
+      "id": "grammar-036",
+      "text": "She wants to become a doctor.",
+      "file": "grammar-036.wav"
+    },
+    {
+      "id": "grammar-037",
+      "text": "He is interested in learning French.",
+      "file": "grammar-037.wav"
+    },
+    {
+      "id": "grammar-038",
+      "text": "This book belongs to me. It is mine.",
+      "file": "grammar-038.wav"
+    },
+    {
+      "id": "grammar-039",
+      "text": "The box is light enough for me to carry.",
+      "file": "grammar-039.wav"
+    },
+    {
+      "id": "grammar-040",
+      "text": "I stayed at home because I was ill.",
+      "file": "grammar-040.wav"
+    },
+    {
+      "id": "grammar-041",
+      "text": "She has lived here since 2020.",
+      "file": "grammar-041.wav"
+    },
+    {
+      "id": "grammar-042",
+      "text": "We have known each other for ten years.",
+      "file": "grammar-042.wav"
+    },
+    {
+      "id": "grammar-043",
+      "text": "I haven't finished my homework yet.",
+      "file": "grammar-043.wav"
+    },
+    {
+      "id": "grammar-044",
+      "text": "At eight last night, I was watching TV.",
+      "file": "grammar-044.wav"
+    },
+    {
+      "id": "grammar-045",
+      "text": "By the time we arrived, the film had already started.",
+      "file": "grammar-045.wav"
+    },
+    {
+      "id": "grammar-046",
+      "text": "If it rains tomorrow, we will stay at home.",
+      "file": "grammar-046.wav"
+    },
+    {
+      "id": "grammar-047",
+      "text": "If I had more money, I would buy a new laptop.",
+      "file": "grammar-047.wav"
+    },
+    {
+      "id": "grammar-048",
+      "text": "If she had studied harder, she would have passed the exam.",
+      "file": "grammar-048.wav"
+    },
+    {
+      "id": "grammar-049",
+      "text": "English is spoken in many countries.",
+      "file": "grammar-049.wav"
+    },
+    {
+      "id": "grammar-050",
+      "text": "The bridge was built in 1990.",
+      "file": "grammar-050.wav"
+    },
+    {
+      "id": "grammar-051",
+      "text": "The woman who lives next door is a nurse.",
+      "file": "grammar-051.wav"
+    },
+    {
+      "id": "grammar-052",
+      "text": "This is the girl whose father is a pilot.",
+      "file": "grammar-052.wav"
+    },
+    {
+      "id": "grammar-053",
+      "text": "You are a student, aren't you?",
+      "file": "grammar-053.wav"
+    },
+    {
+      "id": "grammar-054",
+      "text": "She doesn't eat meat, does she?",
+      "file": "grammar-054.wav"
+    },
+    {
+      "id": "grammar-055",
+      "text": "I used to live in the countryside when I was a child.",
+      "file": "grammar-055.wav"
+    },
+    {
+      "id": "grammar-056",
+      "text": "She is used to getting up early.",
+      "file": "grammar-056.wav"
+    },
+    {
+      "id": "grammar-057",
+      "text": "He said that he was tired at that moment.",
+      "file": "grammar-057.wav"
+    },
+    {
+      "id": "grammar-058",
+      "text": "Do you know where she lives?",
+      "file": "grammar-058.wav"
+    },
+    {
+      "id": "grammar-059",
+      "text": "Despite being tired, she finished the report.",
+      "file": "grammar-059.wav"
+    },
+    {
+      "id": "grammar-060",
+      "text": "It was such an interesting book that I read it twice.",
+      "file": "grammar-060.wav"
+    },
+    {
+      "id": "grammar-061",
+      "text": "She has been studying for two hours and is still working.",
+      "file": "grammar-061.wav"
+    },
+    {
+      "id": "grammar-062",
+      "text": "By this time tomorrow, we will have finished the project.",
+      "file": "grammar-062.wav"
+    },
+    {
+      "id": "grammar-063",
+      "text": "At this time tomorrow, I will be flying to Paris.",
+      "file": "grammar-063.wav"
+    },
+    {
+      "id": "grammar-064",
+      "text": "I wish I had more free time now.",
+      "file": "grammar-064.wav"
+    },
+    {
+      "id": "grammar-065",
+      "text": "I wish I had taken your advice yesterday.",
+      "file": "grammar-065.wav"
+    },
+    {
+      "id": "grammar-066",
+      "text": "If I had gone to bed earlier, I wouldn't be so tired now.",
+      "file": "grammar-066.wav"
+    },
+    {
+      "id": "grammar-067",
+      "text": "She got full marks. She must have studied very hard.",
+      "file": "grammar-067.wav"
+    },
+    {
+      "id": "grammar-068",
+      "text": "You should have called me before you came.",
+      "file": "grammar-068.wav"
+    },
+    {
+      "id": "grammar-069",
+      "text": "I had my car repaired at the garage yesterday.",
+      "file": "grammar-069.wav"
+    },
+    {
+      "id": "grammar-070",
+      "text": "The heavy rain prevented us from going out.",
+      "file": "grammar-070.wav"
+    },
+    {
+      "id": "grammar-071",
+      "text": "He admitted having broken the window.",
+      "file": "grammar-071.wav"
+    },
+    {
+      "id": "grammar-072",
+      "text": "I remember meeting her at the conference last year.",
+      "file": "grammar-072.wav"
+    },
+    {
+      "id": "grammar-073",
+      "text": "I heard someone call my name several times.",
+      "file": "grammar-073.wav"
+    },
+    {
+      "id": "grammar-074",
+      "text": "Neither of the two answers is correct.",
+      "file": "grammar-074.wav"
+    },
+    {
+      "id": "grammar-075",
+      "text": "The man sitting by the window is my uncle.",
+      "file": "grammar-075.wav"
+    },
+    {
+      "id": "grammar-076",
+      "text": "The books written by this author are very popular.",
+      "file": "grammar-076.wav"
+    },
+    {
+      "id": "grammar-077",
+      "text": "The harder you work, the better results you get.",
+      "file": "grammar-077.wav"
+    },
+    {
+      "id": "grammar-078",
+      "text": "Never have I seen such a beautiful sunset.",
+      "file": "grammar-078.wav"
+    },
+    {
+      "id": "grammar-079",
+      "text": "It was Tom who broke the window.",
+      "file": "grammar-079.wav"
+    },
+    {
+      "id": "grammar-080",
+      "text": "I will call you as soon as I get home.",
+      "file": "grammar-080.wav"
+    },
+    {
+      "id": "grammar-081",
+      "text": "Had I known about the delay, I would have left later.",
+      "file": "grammar-081.wav"
+    },
+    {
+      "id": "grammar-082",
+      "text": "Were I in your position, I would accept the offer.",
+      "file": "grammar-082.wav"
+    },
+    {
+      "id": "grammar-083",
+      "text": "Not until he apologised did she agree to speak to him.",
+      "file": "grammar-083.wav"
+    },
+    {
+      "id": "grammar-084",
+      "text": "Hardly had we arrived when it started to rain.",
+      "file": "grammar-084.wav"
+    },
+    {
+      "id": "grammar-085",
+      "text": "No sooner had she left than the phone rang.",
+      "file": "grammar-085.wav"
+    },
+    {
+      "id": "grammar-086",
+      "text": "The doctor recommended that he stay in bed for a week.",
+      "file": "grammar-086.wav"
+    },
+    {
+      "id": "grammar-087",
+      "text": "It is essential that every application be checked carefully.",
+      "file": "grammar-087.wav"
+    },
+    {
+      "id": "grammar-088",
+      "text": "I would rather you didn't tell anyone about this tomorrow.",
+      "file": "grammar-088.wav"
+    },
+    {
+      "id": "grammar-089",
+      "text": "It is high time we went home.",
+      "file": "grammar-089.wav"
+    },
+    {
+      "id": "grammar-090",
+      "text": "Having finished the work, she went home.",
+      "file": "grammar-090.wav"
+    },
+    {
+      "id": "grammar-091",
+      "text": "He seems to have misunderstood the instructions.",
+      "file": "grammar-091.wav"
+    },
+    {
+      "id": "grammar-092",
+      "text": "The painting is believed to have been created in 1890.",
+      "file": "grammar-092.wav"
+    },
+    {
+      "id": "grammar-093",
+      "text": "She has three brothers, all of whom live abroad.",
+      "file": "grammar-093.wav"
+    },
+    {
+      "id": "grammar-094",
+      "text": "The company, whose profits fell last year, is restructuring.",
+      "file": "grammar-094.wav"
+    },
+    {
+      "id": "grammar-095",
+      "text": "You may borrow the car provided that you return it by six.",
+      "file": "grammar-095.wav"
+    },
+    {
+      "id": "grammar-096",
+      "text": "She succeeded in persuading the committee to change its mind.",
+      "file": "grammar-096.wav"
+    },
+    {
+      "id": "grammar-097",
+      "text": "The roof needs to be repaired before winter.",
+      "file": "grammar-097.wav"
+    },
+    {
+      "id": "grammar-098",
+      "text": "Only after the meeting did I realise my mistake.",
+      "file": "grammar-098.wav"
+    },
+    {
+      "id": "grammar-099",
+      "text": "The number of applicants has increased this year.",
+      "file": "grammar-099.wav"
+    },
+    {
+      "id": "grammar-100",
+      "text": "However difficult the task may be, we must finish it.",
+      "file": "grammar-100.wav"
+    },
+    {
+      "id": "grammar-101",
+      "text": "Much as I admire her work, I disagree with her conclusion.",
+      "file": "grammar-101.wav"
+    },
+    {
+      "id": "grammar-102",
+      "text": "Try as he might, he could not open the door.",
+      "file": "grammar-102.wav"
+    },
+    {
+      "id": "grammar-103",
+      "text": "Be that as it may, we still need a decision today.",
+      "file": "grammar-103.wav"
+    },
+    {
+      "id": "grammar-104",
+      "text": "If need be, we can postpone the launch.",
+      "file": "grammar-104.wav"
+    },
+    {
+      "id": "grammar-105",
+      "text": "Had it not been for your help, we would have failed.",
+      "file": "grammar-105.wav"
+    },
+    {
+      "id": "grammar-106",
+      "text": "But for your support, I would have given up long ago.",
+      "file": "grammar-106.wav"
+    },
+    {
+      "id": "grammar-107",
+      "text": "So convincing was his argument that nobody objected.",
+      "file": "grammar-107.wav"
+    },
+    {
+      "id": "grammar-108",
+      "text": "Such was the force of the wind that several trees fell.",
+      "file": "grammar-108.wav"
+    },
+    {
+      "id": "grammar-109",
+      "text": "Under no circumstances should you disclose this password.",
+      "file": "grammar-109.wav"
+    },
+    {
+      "id": "grammar-110",
+      "text": "Little did she know that the letter would change her life.",
+      "file": "grammar-110.wav"
+    },
+    {
+      "id": "grammar-111",
+      "text": "Only when all the data had been analysed did the team publish its findings.",
+      "file": "grammar-111.wav"
+    },
+    {
+      "id": "grammar-112",
+      "text": "I would rather you had told me about the problem yesterday.",
+      "file": "grammar-112.wav"
+    },
+    {
+      "id": "grammar-113",
+      "text": "He spoke quietly lest he should wake the baby.",
+      "file": "grammar-113.wav"
+    },
+    {
+      "id": "grammar-114",
+      "text": "The machine is thought to have been running continuously for a week.",
+      "file": "grammar-114.wav"
+    },
+    {
+      "id": "grammar-115",
+      "text": "Having been informed of the risks, she signed the agreement.",
+      "file": "grammar-115.wav"
+    },
+    {
+      "id": "grammar-116",
+      "text": "The principles upon which the system is based are sound.",
+      "file": "grammar-116.wav"
+    },
+    {
+      "id": "grammar-117",
+      "text": "The person to whom the letter was addressed has moved away.",
+      "file": "grammar-117.wav"
+    },
+    {
+      "id": "grammar-118",
+      "text": "What she needs most is a period of complete rest.",
+      "file": "grammar-118.wav"
+    },
+    {
+      "id": "grammar-119",
+      "text": "He had not been consulted, nor had he been informed of the decision.",
+      "file": "grammar-119.wav"
+    },
+    {
+      "id": "grammar-120",
+      "text": "I had no choice but to accept the offer.",
+      "file": "grammar-120.wav"
+    },
+    {
+      "id": "preview",
+      "text": "She goes to school every day.",
+      "file": "preview.wav"
+    }
+  ]
+}

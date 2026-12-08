@@ -1,0 +1,7 @@
+{
+  "name": "english-grammar-gap-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quiz ngữ pháp tiếng Anh điền từ còn thiếu dành cho livestream",
+  "scripts": { "start": "node server.js", "test": "node --test test.js audio.test.js" }
+}
