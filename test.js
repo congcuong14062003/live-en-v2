@@ -7,10 +7,19 @@ const rows = Object.values(bank).flat();
 
 test('grammar bank covers six levels with unique sentences, one gap and four reviewed choices', () => {
   assert.equal(stats.total, rows.length);
-  assert.ok(stats.total >= 120);
+  assert.equal(stats.total, 2000);
+  assert.deepEqual(stats.byLevel, { A1: 334, A2: 334, B1: 333, B2: 333, C1: 333, C2: 333 });
   assert.equal(new Set(rows.map(q => q.id)).size, rows.length);
   assert.equal(new Set(rows.map(q => q.sentence)).size, rows.length);
-  for (const level of Object.keys(bank)) assert.ok(bank[level].length >= 20, level);
+  for (const level of Object.keys(bank)) assert.ok(new Set(bank[level].map(q => q.topic)).size >= 25, level);
+  const fs = require('node:fs');
+  const core = fs.readFileSync('data/questions-core.tsv', 'utf8').trim().split(/\r?\n/);
+  const complete = fs.readFileSync('data/questions.tsv', 'utf8').trim().split(/\r?\n/);
+  assert.equal(core.length, 121); assert.deepEqual(complete.slice(0, core.length), core);
+  const manifest = require('./data/question-bank-manifest.json');
+  assert.equal(manifest.total, 2000); assert.equal(manifest.additions, 1880);
+  assert.ok(manifest.families.length >= 150);
+  for (const family of manifest.families) assert.ok(family.added >= 10, `${family.level}/${family.topic}`);
   for (const row of rows) {
     assert.equal(row.sentence.split('____').length, 2, row.id);
     assert.equal(new Set(row.choices).size, 4, row.id);
@@ -135,7 +144,23 @@ test('HTTP assets, controls and SSE work; raw answers stay private and LAN clien
     const reader = stream.body.getReader();
     const data = new TextDecoder().decode((await reader.read()).value);
     assert.match(data, /^data: /);
-    const snapshot = JSON.parse(data.slice(6).trim()); assert.equal(snapshot.question.answer, undefined); assert.ok(snapshot.question.sentence.includes('____')); await reader.cancel();
+    const snapshot = JSON.parse(data.slice(6).trim()); assert.equal(snapshot.question.answer, undefined); assert.ok(snapshot.question.sentence.includes('____'));
+    assert.equal(snapshot.acceptingAnswers, true); assert.equal(snapshot.chat.received, 0);
+    const letter = 'ABCD'[snapshot.question.options.indexOf(rows.find(row => row.id === snapshot.question.id).answer)];
+    const firstScore = await control('test-comment', { name: 'Người thử sớm', content: letter });
+    assert.equal((await firstScore.json()).leaderboard[0].points, 13);
+    const scorePush = new TextDecoder().decode((await reader.read()).value);
+    assert.equal(JSON.parse(scorePush.slice(6).trim()).leaderboard[0].points, 13); await reader.cancel();
+    await control('reveal');
+    const graceScore = await (await control('test-comment', { name: 'Người thử bù trễ', content: letter })).json();
+    assert.equal(graceScore.phase, 'answer'); assert.equal(graceScore.acceptingAnswers, true);
+    assert.equal(graceScore.leaderboard.find(row => row.name === 'Người thử bù trễ').points, 10);
+    assert.equal(graceScore.chat.received, 0);
+    const repeated = await (await control('test-comment', { name: 'Người thử sớm', content: letter })).json();
+    assert.equal(repeated.answers[0].status, 'duplicate');
+    assert.equal((await control('connect-chat', { username: 'https://tiktok.com/@invalid' })).status, 400);
+    assert.equal((await control('disconnect-chat')).status, 200);
+    await control('start');
     for (const action of ['pause', 'reveal', 'next', 'resume', 'preview-voice', 'reset', 'start']) assert.equal((await control(action)).status, 200, action);
     assert.equal((await control('invalid-action')).status, 400);
     for (const body of ['null', '{bad']) assert.equal((await fetch(base + '/control', { method: 'POST', body })).status, 400);

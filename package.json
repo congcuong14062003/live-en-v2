@@ -3,5 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "description": "Quiz ngữ pháp tiếng Anh điền từ còn thiếu dành cho livestream",
-  "scripts": { "start": "node server.js", "test": "node --test test.js audio.test.js" }
+  "scripts": {
+    "start": "node server.js",
+    "build:questions": "node tools/build-questions.js",
+    "check:questions": "node tools/build-questions.js --check",
+    "test": "node --test test.js audio.test.js scoring.test.js tiktok.test.js"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "2.5.0"
+  }
 }

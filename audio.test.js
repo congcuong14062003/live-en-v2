@@ -95,6 +95,11 @@ test('a genuine context suspension asks for a gesture and resumes on the next cl
   h.contexts[0].state = 'suspended'; h.contexts[0].onstatechange(); assert.equal(h.unlock.at(-1), true);
   await h.audio.unlock(); assert.equal(h.unlock.at(-1), false);
 });
+test('recorded speech supports four-digit IDs through question 2000', async () => {
+  const h = harness(); await h.audio.unlock(); await h.audio.speak('grammar-2000');
+  assert.ok(h.contexts[0].nodes.some(node => node.buffer?.url === '/voice/grammar-2000.wav' && node.started));
+  assert.equal(h.errors.length, 0);
+});
 
 test('all recorded answers match the bank and contain audible PCM within the default reveal time', () => {
   const fs = require('node:fs');

@@ -1,0 +1,1983 @@
+{
+  "total": 2000,
+  "core": 120,
+  "additions": 1880,
+  "byLevel": {
+    "A1": 334,
+    "A2": 334,
+    "B1": 333,
+    "B2": 333,
+    "C1": 333,
+    "C2": 333
+  },
+  "topics": [
+    "A few với danh từ số nhiều",
+    "A number of và động từ số nhiều",
+    "Accused, suspected, convicted of",
+    "All of whom và người",
+    "Allow + tân ngữ + to V",
+    "Although + mệnh đề nhượng bộ",
+    "Any trong phủ định với danh từ không đếm được",
+    "As if với giả định trái sự thật",
+    "Be going to",
+    "Be that as it may",
+    "Be used to",
+    "Be used to + V-ing",
+    "Because và mệnh đề nguyên nhân",
+    "Before + V-ing",
+    "Bị động hiện tại",
+    "Bị động hiện tại hoàn thành",
+    "Bị động hiện tại: made",
+    "Bị động quá khứ",
+    "Bị động quá khứ: written",
+    "Bị động sau need",
+    "Bị động tường thuật",
+    "Bị động với động từ khuyết thiếu",
+    "Both ... and",
+    "But for và điều kiện ngầm",
+    "By no means và cụm phủ định",
+    "Can + động từ nguyên mẫu",
+    "Câu chẻ",
+    "Câu hỏi đuôi",
+    "Câu hỏi đuôi với are",
+    "Câu hỏi gián tiếp",
+    "Câu hỏi hiện tại",
+    "Câu hỏi quá khứ",
+    "Câu hỏi với do",
+    "Câu hỏi với does",
+    "Câu mệnh lệnh",
+    "Cấu trúc cố định",
+    "Cấu trúc tuyệt đối Weather permitting",
+    "Cụm giới từ",
+    "Cụm tần suất once a",
+    "Danh động từ",
+    "Danh động từ hoàn thành",
+    "Danh từ không đếm được",
+    "Danh từ số nhiều",
+    "Danh từ số nhiều bất quy tắc children",
+    "Despite + cụm danh từ",
+    "Dự định be going to",
+    "Đại từ phản thân ourselves",
+    "Đại từ quan hệ",
+    "Đại từ sở hữu",
+    "Đại từ sở hữu mine",
+    "Đại từ tân ngữ",
+    "Đại từ tân ngữ me",
+    "Đảo ngữ",
+    "Đảo ngữ điều kiện",
+    "Đảo ngữ điều kiện quá khứ với Had",
+    "Đảo ngữ điều kiện với Should",
+    "Đảo ngữ điều kiện với Were",
+    "Đảo ngữ kết quả",
+    "Đảo ngữ Never với hiện tại hoàn thành",
+    "Đảo ngữ nhượng bộ",
+    "Đảo ngữ Not until",
+    "Đảo ngữ Only after",
+    "Đảo ngữ phủ định",
+    "Đảo ngữ so + tính từ",
+    "Đảo ngữ such + be",
+    "Đảo ngữ với nor",
+    "Đảo ngữ với only",
+    "Đảo ngữ với such",
+    "Điều kiện hỗn hợp",
+    "Điều kiện hỗn hợp: kết quả hiện tại",
+    "Điều kiện không có if",
+    "Điều kiện loại 0",
+    "Điều kiện loại 1",
+    "Điều kiện loại 1 với will",
+    "Điều kiện loại 2",
+    "Điều kiện loại 2 với would",
+    "Điều kiện loại 3",
+    "Điều kiện loại 3: would have",
+    "Động từ khuyết thiếu",
+    "Động từ nguyên mẫu",
+    "Động từ to be",
+    "Động từ tri giác",
+    "Động từ trong câu hỏi gián tiếp",
+    "Either ... or",
+    "Enjoy + V-ing",
+    "Enough",
+    "Enough sau tính từ",
+    "For / since",
+    "For fear of + V-ing",
+    "For với khoảng thời gian",
+    "Giả định",
+    "Giả định bị động",
+    "Giả định bị động sau essential",
+    "Giả định cố định",
+    "Giả định hoàn thành",
+    "Giả định sau recommend",
+    "Giả định với lest",
+    "Giới từ + danh động từ",
+    "Giới từ + V-ing",
+    "Giới từ at trước giờ",
+    "Giới từ on trước ngày",
+    "Giới từ sau depend",
+    "Giới từ thời gian",
+    "Giới từ trang trọng + which",
+    "Give up + V-ing",
+    "Had it not been for",
+    "Hardly ... when",
+    "Have got với ngôi ba số ít",
+    "Have to diễn tả nghĩa vụ",
+    "Hedging với seems that",
+    "Hiện tại đơn",
+    "Hiện tại đơn: ngôi số nhiều",
+    "Hiện tại đơn: thêm s",
+    "Hiện tại hoàn thành",
+    "Hiện tại hoàn thành tiếp diễn",
+    "Hiện tại hoàn thành: quá khứ phân từ",
+    "Hiện tại tiếp diễn",
+    "Hiện tại tiếp diễn: is",
+    "Hòa hợp chủ vị",
+    "How many với danh từ đếm được",
+    "If need be trong văn phong trang trọng",
+    "Insofar as trong mệnh đề giới hạn",
+    "Inversion với only",
+    "It is high time + quá khứ đơn",
+    "It's high time",
+    "Không cần nhưng đã làm: need not have",
+    "Lẽ ra nên làm",
+    "Lẽ ra nên làm: should have",
+    "Lest và giả định đề phòng",
+    "Let us và động từ nguyên mẫu",
+    "Liên từ",
+    "Liên từ điều kiện",
+    "Little did ... know",
+    "Little với danh từ không đếm được",
+    "Lời nói gián tiếp",
+    "Lùi thì trong lời nói gián tiếp",
+    "Lượng từ",
+    "Make + tân ngữ + nguyên mẫu",
+    "Mạo từ",
+    "Mạo từ a trước phụ âm",
+    "Mạo từ an trước nguyên âm",
+    "Mạo từ the với vật duy nhất",
+    "Mặc dù",
+    "Mệnh đề nhấn mạnh",
+    "Mệnh đề nhượng bộ",
+    "Mệnh đề quan hệ",
+    "Mệnh đề quan hệ rút gọn",
+    "Mệnh đề quan hệ với giới từ",
+    "Mệnh đề thời gian",
+    "Much as: nhượng bộ trang trọng",
+    "Much với danh từ không đếm được",
+    "Ngăn cản",
+    "Nguyên mẫu hoàn thành",
+    "Nguyên mẫu hoàn thành bị động",
+    "Nguyên mẫu hoàn thành sau first",
+    "Nguyên mẫu hoàn thành tiếp diễn",
+    "Nguyên mẫu hoàn thành trong tường thuật",
+    "Nhờ người làm",
+    "Nhờ người làm với have something done",
+    "Nhượng bộ tính từ + as",
+    "No sooner ... than",
+    "Not only ... but also",
+    "On no account và đảo ngữ",
+    "Ought to và lời khuyên",
+    "Phân từ bị động hoàn thành",
+    "Phân từ hoàn thành",
+    "Phân từ hoàn thành chủ động",
+    "Phân từ phủ định chỉ nguyên nhân",
+    "Phép thế mệnh đề với so",
+    "Phủ định hiện tại",
+    "Phủ định quá khứ",
+    "Phủ định với do not",
+    "Phủ định với does not",
+    "Prevent from + V-ing",
+    "Provided that chỉ điều kiện",
+    "Quá khứ bất quy tắc",
+    "Quá khứ bất quy tắc: bought",
+    "Quá khứ đơn",
+    "Quá khứ đơn của động từ có quy tắc",
+    "Quá khứ hoàn thành",
+    "Quá khứ hoàn thành tiếp diễn",
+    "Quá khứ hoàn thành với had",
+    "Quá khứ tiếp diễn",
+    "Quá khứ tiếp diễn với was",
+    "Quá khứ to be",
+    "Quan hệ bộ phận với whom",
+    "Quan hệ rút gọn bị động",
+    "Quan hệ rút gọn chủ động",
+    "Remember + V-ing",
+    "Sau did dùng nguyên mẫu",
+    "Sau did not dùng nguyên mẫu",
+    "Should + động từ nguyên mẫu",
+    "Since với mốc bắt đầu",
+    "So / such",
+    "So sánh bằng",
+    "So sánh bằng as ... as",
+    "So sánh hơn",
+    "So sánh hơn với than",
+    "So sánh kép",
+    "So sánh kép the more ... the more",
+    "So sánh nhất",
+    "So sánh nhất với most",
+    "Such ... that với cụm danh từ",
+    "Suy đoán quá khứ",
+    "Suy đoán quá khứ với must have",
+    "There are với số nhiều",
+    "There is / are",
+    "There is với số ít",
+    "Those với danh từ số nhiều",
+    "Tỉnh lược động từ với so",
+    "Tính từ đuôi ing chỉ đặc tính",
+    "Tính từ sở hữu",
+    "Tính từ sở hữu her",
+    "To be với danh từ số ít",
+    "To be với danh từ số nhiều",
+    "To be với I",
+    "To V chỉ mục đích",
+    "Trạng từ",
+    "Trạng từ bổ nghĩa động từ",
+    "Try as ... might",
+    "Từ chỉ định",
+    "Tương lai đơn",
+    "Tương lai hoàn thành",
+    "Tương lai hoàn thành tiếp diễn",
+    "Tương lai tiếp diễn",
+    "Tương lai với will",
+    "Under no circumstances và đảo ngữ",
+    "Unless và mệnh đề điều kiện",
+    "Used to",
+    "Used to chỉ thói quen cũ",
+    "Want + to V",
+    "Was với số ít",
+    "Were với số nhiều",
+    "Whatever trong mệnh đề nhượng bộ",
+    "Whenever và mệnh đề thời gian",
+    "Where trong mệnh đề quan hệ nơi chốn",
+    "Whether trong câu hỏi tường thuật",
+    "Which thay cho cả mệnh đề",
+    "Which thay cho vật",
+    "Who hỏi chủ ngữ",
+    "Who làm chủ ngữ quan hệ",
+    "Whose chỉ sở hữu trong quan hệ",
+    "Wish ở hiện tại",
+    "Wish ở quá khứ",
+    "Wish tiếc nuối quá khứ",
+    "Wish trái hiện tại",
+    "With a view to + V-ing",
+    "Would rather",
+    "Would rather về quá khứ",
+    "Yet trong câu phủ định hoàn thành"
+  ],
+  "families": [
+    {
+      "level": "A1",
+      "topic": "To be với I",
+      "added": 12,
+      "frames": [
+        "I ____ {0}.",
+        "Today I ____ {0}.",
+        "Right now, I ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "To be với danh từ số ít",
+      "added": 12,
+      "frames": [
+        "This notebook ____ {0}.",
+        "Her jacket ____ {0}.",
+        "My backpack ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "To be với danh từ số nhiều",
+      "added": 12,
+      "frames": [
+        "These books ____ {0}.",
+        "Those boxes ____ {0}.",
+        "My shoes ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Hiện tại đơn: thêm s",
+      "added": 12,
+      "frames": [
+        "She ____ {0} every day.",
+        "He usually ____ {0}.",
+        "My uncle ____ {0} on Mondays."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Hiện tại đơn: ngôi số nhiều",
+      "added": 12,
+      "frames": [
+        "We ____ {0} every day.",
+        "They usually ____ {0}.",
+        "My parents ____ {0} on Fridays."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Phủ định với does not",
+      "added": 12,
+      "frames": [
+        "She ____ eat {0}.",
+        "My brother ____ cook {0}.",
+        "He ____ buy {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Phủ định với do not",
+      "added": 12,
+      "frames": [
+        "We ____ need {0}.",
+        "They ____ want {0}.",
+        "My friends ____ buy {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Câu hỏi với do",
+      "added": 12,
+      "frames": [
+        "____ you buy {0}?",
+        "____ they sell {0}?",
+        "____ we need {0}?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Câu hỏi với does",
+      "added": 12,
+      "frames": [
+        "____ she buy {0}?",
+        "____ your father sell {0}?",
+        "____ he need {0}?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Mạo từ a trước phụ âm",
+      "added": 12,
+      "frames": [
+        "This is ____ {0}.",
+        "I can see ____ {0}.",
+        "There is ____ {0} in the picture."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Mạo từ an trước nguyên âm",
+      "added": 12,
+      "frames": [
+        "This is ____ {0}.",
+        "We can see ____ {0}.",
+        "There is ____ {0} near the door."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Tính từ sở hữu her",
+      "added": 12,
+      "frames": [
+        "Anna has a {0}. This is ____ {0}.",
+        "Lily has a {0}. That is ____ {0}.",
+        "Mia has a {0}. Here is ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Đại từ tân ngữ me",
+      "added": 12,
+      "frames": [
+        "Please help ____ {0}.",
+        "Can you help ____ {0}?",
+        "My sister helps ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "There is với số ít",
+      "added": 12,
+      "frames": [
+        "There ____ a {0} in the room.",
+        "There ____ a {0} near the window.",
+        "There ____ a {0} by the door."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "There are với số nhiều",
+      "added": 12,
+      "frames": [
+        "There ____ three {0} here.",
+        "There ____ two {0} in the room.",
+        "There ____ four {0} by the door."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Can + động từ nguyên mẫu",
+      "added": 12,
+      "frames": [
+        "She can ____ {0}.",
+        "We can ____ {0} after school.",
+        "My brother can ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Hiện tại tiếp diễn: is",
+      "added": 12,
+      "frames": [
+        "Look! The boy ____ {0}.",
+        "The girl ____ {0} now.",
+        "My sister ____ {0} at the moment."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Giới từ at trước giờ",
+      "added": 11,
+      "frames": [
+        "The class starts ____ {0}.",
+        "The shop opens ____ {0}.",
+        "The bus leaves ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Giới từ on trước ngày",
+      "added": 11,
+      "frames": [
+        "The lesson is ____ {0}.",
+        "The game is ____ {0}.",
+        "My music class is ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "How many với danh từ đếm được",
+      "added": 11,
+      "frames": [
+        "How ____ {0} do you need?",
+        "How ____ {0} are in the bag?",
+        "How ____ {0} can you see?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Let us và động từ nguyên mẫu",
+      "added": 11,
+      "frames": [
+        "Let's ____ to {0}.",
+        "Let us ____ to {0} now.",
+        "Let's ____ to {0} together."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Đại từ phản thân ourselves",
+      "added": 11,
+      "frames": [
+        "We planned {0} by ____.",
+        "We organised {0} by ____.",
+        "We managed {0} by ____."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Have got với ngôi ba số ít",
+      "added": 11,
+      "frames": [
+        "She ____ got {0}.",
+        "He ____ got {0}.",
+        "My cousin ____ got {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Those với danh từ số nhiều",
+      "added": 11,
+      "frames": [
+        "____ {0} over there are mine.",
+        "____ {0} near the door are hers.",
+        "____ {0} on that table are new."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Đại từ sở hữu mine",
+      "added": 11,
+      "frames": [
+        "These {0} belong to me. They are ____.",
+        "Those {0} are not yours; they are ____.",
+        "I bought these {0}. They are ____."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Mạo từ the với vật duy nhất",
+      "added": 11,
+      "frames": [
+        "____ sun {0}.",
+        "____ sun usually {0}.",
+        "____ sun often {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A1",
+      "topic": "Danh từ số nhiều bất quy tắc children",
+      "added": 11,
+      "frames": [
+        "These ____ {0}.",
+        "Those ____ {0}.",
+        "Our two ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Quá khứ đơn của động từ có quy tắc",
+      "added": 12,
+      "frames": [
+        "We ____ {0} yesterday.",
+        "She ____ {0} last week.",
+        "They ____ {0} last summer."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Quá khứ bất quy tắc: bought",
+      "added": 12,
+      "frames": [
+        "He ____ {0} yesterday.",
+        "I ____ {0} last Saturday.",
+        "We ____ {0} two days ago."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Sau did dùng nguyên mẫu",
+      "added": 12,
+      "frames": [
+        "Did you ____ {0} yesterday?",
+        "Did she ____ {0} last night?",
+        "Did they ____ {0} on Sunday?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Sau did not dùng nguyên mẫu",
+      "added": 12,
+      "frames": [
+        "We did not ____ {0} yesterday.",
+        "He did not ____ {0} last week.",
+        "I did not ____ {0} this morning."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Was với số ít",
+      "added": 12,
+      "frames": [
+        "She ____ {0} yesterday.",
+        "My father ____ {0} last night.",
+        "I ____ {0} on Sunday."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Were với số nhiều",
+      "added": 12,
+      "frames": [
+        "They ____ {0} yesterday.",
+        "We ____ {0} last weekend.",
+        "My cousins ____ {0} last night."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "So sánh hơn với than",
+      "added": 12,
+      "frames": [
+        "This {0} is cheaper ____ that one.",
+        "My {0} is smaller ____ yours.",
+        "Her {0} is older ____ mine."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "So sánh nhất với most",
+      "added": 12,
+      "frames": [
+        "Of all ten, this is the ____ interesting {0}.",
+        "Of all ten, that was the ____ exciting {0}.",
+        "Of all ten, it is the ____ enjoyable {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "So sánh bằng as ... as",
+      "added": 12,
+      "frames": [
+        "This {0} is as good ____ that one.",
+        "My {0} is as old ____ yours.",
+        "Her {0} is as small ____ mine."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Trạng từ bổ nghĩa động từ",
+      "added": 12,
+      "frames": [
+        "Please read {0} ____; every detail matters.",
+        "She checked {0} ____ to avoid mistakes.",
+        "We examined {0} ____ before signing."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Much với danh từ không đếm được",
+      "added": 12,
+      "frames": [
+        "How ____ {0} do we need?",
+        "How ____ {0} is left?",
+        "How ____ {0} can I buy?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "A few với danh từ số nhiều",
+      "added": 12,
+      "frames": [
+        "I bought ____ {0} yesterday.",
+        "We need ____ {0} for the trip.",
+        "She packed ____ {0} in her bag."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Want + to V",
+      "added": 12,
+      "frames": [
+        "I want ____ {0}.",
+        "She wants ____ {0} today.",
+        "They want ____ {0} for the trip."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Enjoy + V-ing",
+      "added": 12,
+      "frames": [
+        "She enjoys ____ {0}.",
+        "We enjoy ____ {0} after dinner.",
+        "My father enjoys ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Giới từ + danh động từ",
+      "added": 12,
+      "frames": [
+        "She is interested in ____ {0}.",
+        "We are interested in ____ {0}.",
+        "Are you interested in ____ {0}?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Tương lai với will",
+      "added": 12,
+      "frames": [
+        "We will ____ {0} tomorrow.",
+        "She will ____ {0} next week.",
+        "They will ____ {0} next month."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Dự định be going to",
+      "added": 12,
+      "frames": [
+        "We are going ____ {0}.",
+        "She is going ____ {0} next week.",
+        "They are going ____ {0} tomorrow."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Should + động từ nguyên mẫu",
+      "added": 11,
+      "frames": [
+        "You should ____ {0}.",
+        "We should ____ {0} in hot weather.",
+        "He should ____ {0} after exercise."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Because và mệnh đề nguyên nhân",
+      "added": 11,
+      "frames": [
+        "We stayed inside ____ {0}.",
+        "I took an umbrella ____ {0}.",
+        "They closed the windows ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Before + V-ing",
+      "added": 11,
+      "frames": [
+        "Check {0} before ____ the house.",
+        "Remember {0} before ____ home.",
+        "Do not forget {0} before ____ the flat."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Cụm tần suất once a",
+      "added": 11,
+      "frames": [
+        "We clean {0} once ____ week.",
+        "She checks {0} twice ____ week.",
+        "They wash {0} once ____ week."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "To V chỉ mục đích",
+      "added": 11,
+      "frames": [
+        "I went to the shop ____ {0}.",
+        "She went to the market ____ {0}.",
+        "We went to the supermarket ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Tính từ đuôi ing chỉ đặc tính",
+      "added": 11,
+      "frames": [
+        "The {0} was so ____ that I fell asleep.",
+        "I found the {0} very ____.",
+        "That {0} was too ____ to watch again."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Enough sau tính từ",
+      "added": 11,
+      "frames": [
+        "This {0} is light ____ to carry.",
+        "That {0} is small ____ to fit here.",
+        "This {0} is cheap ____ to buy."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Any trong phủ định với danh từ không đếm được",
+      "added": 11,
+      "frames": [
+        "There isn't ____ {0} left.",
+        "We don't have ____ {0}.",
+        "She hasn't got ____ {0} at home."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Have to diễn tả nghĩa vụ",
+      "added": 11,
+      "frames": [
+        "We ____ to {0}.",
+        "They ____ to {0}.",
+        "I ____ to {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "A2",
+      "topic": "Ought to và lời khuyên",
+      "added": 11,
+      "frames": [
+        "You ought ____ {0}.",
+        "We ought ____ {0}.",
+        "She ought ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Hiện tại hoàn thành: quá khứ phân từ",
+      "added": 13,
+      "frames": [
+        "Have you ever ____ {0}?",
+        "She has never ____ {0}.",
+        "We have already ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Since với mốc bắt đầu",
+      "added": 12,
+      "frames": [
+        "She has worked here ____ {0}.",
+        "We have lived here ____ {0}.",
+        "He has been a teacher ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "For với khoảng thời gian",
+      "added": 12,
+      "frames": [
+        "We have been here ____ {0}.",
+        "She has studied English ____ {0}.",
+        "He has worked here ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Yet trong câu phủ định hoàn thành",
+      "added": 12,
+      "frames": [
+        "I have not read {0} ____.",
+        "She has not checked {0} ____.",
+        "We have not discussed {0} ____."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Quá khứ tiếp diễn với was",
+      "added": 12,
+      "frames": [
+        "At nine last night, I ____ {0}.",
+        "She ____ {0} when the phone rang.",
+        "He ____ {0} at six yesterday."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Quá khứ hoàn thành với had",
+      "added": 12,
+      "frames": [
+        "By noon yesterday, she ____ finished {0}.",
+        "By then, he ____ already completed {0}.",
+        "By Monday, I ____ already submitted {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Điều kiện loại 0",
+      "added": 12,
+      "frames": [
+        "If you heat {0}, it ____.",
+        "If {0} gets hot enough, it ____.",
+        "If you leave {0} in the sun, it ____."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Điều kiện loại 1 với will",
+      "added": 12,
+      "frames": [
+        "If it rains, we ____ cancel {0}.",
+        "If it snows, they ____ postpone {0}.",
+        "If the storm gets worse, I ____ cancel {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Điều kiện loại 2 với would",
+      "added": 12,
+      "frames": [
+        "If I had more time, I ____ learn {0}.",
+        "If she had more time, she ____ study {0}.",
+        "If we had more time, we ____ practise {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Điều kiện loại 3: would have",
+      "added": 12,
+      "frames": [
+        "If I had worked harder, I would ____ passed {0}.",
+        "If she had revised, she would ____ passed {0}.",
+        "If we had studied, we would ____ passed {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Bị động hiện tại: made",
+      "added": 12,
+      "frames": [
+        "These chairs are ____ from {0}.",
+        "This table is ____ from {0}.",
+        "Those shelves are ____ from {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Bị động quá khứ: written",
+      "added": 12,
+      "frames": [
+        "The letter was ____ by {0}.",
+        "This report was ____ by {0}.",
+        "The article was ____ by {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Who làm chủ ngữ quan hệ",
+      "added": 12,
+      "frames": [
+        "The woman ____ {0} is my aunt.",
+        "The man ____ {0} is our neighbour.",
+        "The student ____ {0} is in my class."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Whose chỉ sở hữu trong quan hệ",
+      "added": 12,
+      "frames": [
+        "The girl ____ {0} is red is waiting outside.",
+        "The boy ____ {0} is red is my cousin.",
+        "The woman ____ {0} is red is our guide."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Which thay cho vật",
+      "added": 12,
+      "frames": [
+        "The {0} ____ I bought is broken.",
+        "The {0} ____ she ordered has arrived.",
+        "The {0} ____ we found is new."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Câu hỏi đuôi với are",
+      "added": 12,
+      "frames": [
+        "You are {0}, ____ you?",
+        "You are still {0}, ____ you?",
+        "You are usually {0}, ____ you?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Used to chỉ thói quen cũ",
+      "added": 12,
+      "frames": [
+        "I used to ____ to {0}.",
+        "She used to ____ to {0} every day.",
+        "We used to ____ to {0} after lunch."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Be used to + V-ing",
+      "added": 12,
+      "frames": [
+        "She is used to ____ {0}.",
+        "I am used to ____ {0}.",
+        "They are used to ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Lùi thì trong lời nói gián tiếp",
+      "added": 12,
+      "frames": [
+        "She said that she ____ {0} at that time.",
+        "He told us he ____ {0} then.",
+        "I said that I ____ {0} at that moment."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Động từ trong câu hỏi gián tiếp",
+      "added": 12,
+      "frames": [
+        "Do you know if he ____ {0}?",
+        "I wonder whether she ____ {0}.",
+        "Can you tell me if he ____ {0}?"
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Despite + cụm danh từ",
+      "added": 12,
+      "frames": [
+        "____ {0}, the event continued.",
+        "____ {0}, we stayed outside.",
+        "____ {0}, they carried on playing."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Whether trong câu hỏi tường thuật",
+      "added": 12,
+      "frames": [
+        "He asked ____ she had {0}.",
+        "She wanted to know ____ I had {0}.",
+        "They asked ____ we needed {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Where trong mệnh đề quan hệ nơi chốn",
+      "added": 12,
+      "frames": [
+        "This is the place ____ she {0}.",
+        "That is the building ____ he {0}.",
+        "Here is the centre ____ our teacher {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Although + mệnh đề nhượng bộ",
+      "added": 12,
+      "frames": [
+        "____ {0}, we continued.",
+        "____ {0}, she stayed calm.",
+        "____ {0}, they did not give up."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Giới từ sau depend",
+      "added": 12,
+      "frames": [
+        "The decision depends ____ {0}.",
+        "Our plan depends ____ {0}.",
+        "The outcome depends ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B1",
+      "topic": "Who hỏi chủ ngữ",
+      "added": 12,
+      "frames": [
+        "____ {0}? Tom did.",
+        "____ {0}? My sister did.",
+        "____ {0}? The manager did."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Hiện tại hoàn thành tiếp diễn",
+      "added": 13,
+      "frames": [
+        "She has been ____ {0} for two hours.",
+        "We have been ____ {0} all morning.",
+        "He has been ____ {0} since eight."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Quá khứ hoàn thành tiếp diễn",
+      "added": 12,
+      "frames": [
+        "She had been ____ {0} before she took a break.",
+        "We had been ____ {0} when the power failed.",
+        "He had been ____ {0} before lunch."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Tương lai tiếp diễn",
+      "added": 12,
+      "frames": [
+        "At this time tomorrow, I will be ____ {0}.",
+        "Next Monday morning, she will be ____ {0}.",
+        "At noon tomorrow, we will be ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Tương lai hoàn thành",
+      "added": 12,
+      "frames": [
+        "By Friday, we will have ____ {0}.",
+        "She will have ____ {0} by tomorrow.",
+        "By next month, I will have ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Tương lai hoàn thành tiếp diễn",
+      "added": 12,
+      "frames": [
+        "By noon, I will have been ____ {0} for five hours.",
+        "By June, she will have been ____ {0} for a year.",
+        "By Friday, we will have been ____ {0} for a week."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Wish trái hiện tại",
+      "added": 12,
+      "frames": [
+        "I wish I ____ {0} now.",
+        "She wishes she ____ {0} right now.",
+        "We wish we ____ {0} at the moment."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Wish tiếc nuối quá khứ",
+      "added": 12,
+      "frames": [
+        "I wish I had ____ {0} last Friday.",
+        "She wishes she had ____ {0} last week.",
+        "We wish we had ____ {0} before the trip."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Điều kiện hỗn hợp: kết quả hiện tại",
+      "added": 12,
+      "frames": [
+        "If I had rested, I ____ feel {0} now.",
+        "If she had slept, she ____ feel {0} now.",
+        "If we had taken a break, we ____ feel {0} now."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Suy đoán quá khứ với must have",
+      "added": 12,
+      "frames": [
+        "He must have ____ {0} at home.",
+        "She must have ____ {0} on the train.",
+        "They must have ____ {0} in the taxi."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Lẽ ra nên làm: should have",
+      "added": 12,
+      "frames": [
+        "You should have ____ {0} before leaving.",
+        "We should have ____ {0} yesterday.",
+        "She should have ____ {0} before paying."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Không cần nhưng đã làm: need not have",
+      "added": 12,
+      "frames": [
+        "You need not have ____ {0}; we have enough.",
+        "We need not have ____ {0}; there is plenty.",
+        "She need not have ____ {0}; I already had some."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Bị động với động từ khuyết thiếu",
+      "added": 12,
+      "frames": [
+        "The {0} must be ____ today.",
+        "The {0} should be ____ by Friday.",
+        "The {0} will be ____ tomorrow."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Bị động hiện tại hoàn thành",
+      "added": 12,
+      "frames": [
+        "The {0} has already been ____.",
+        "This {0} has just been ____.",
+        "Our {0} has not been ____ yet."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Nhờ người làm với have something done",
+      "added": 12,
+      "frames": [
+        "I had my {0} ____ yesterday.",
+        "She is having her {0} ____ today.",
+        "We will have our {0} ____ next week."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Allow + tân ngữ + to V",
+      "added": 12,
+      "frames": [
+        "They allowed us ____ {0}.",
+        "She allows visitors ____ {0}.",
+        "The manager allowed me ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Make + tân ngữ + nguyên mẫu",
+      "added": 12,
+      "frames": [
+        "The editor made me ____ {0}.",
+        "Our tutor made us ____ {0}.",
+        "She made him ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Prevent from + V-ing",
+      "added": 12,
+      "frames": [
+        "The guard prevented us from ____ {0}.",
+        "The barrier prevented people from ____ {0}.",
+        "The police prevented them from ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Quan hệ rút gọn chủ động",
+      "added": 12,
+      "frames": [
+        "The people ____ {0} are tourists.",
+        "The students ____ {0} need tickets.",
+        "The passengers ____ {0} look tired."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Quan hệ rút gọn bị động",
+      "added": 12,
+      "frames": [
+        "The letters ____ by {0} were published.",
+        "The reports ____ by {0} are useful.",
+        "The articles ____ by {0} won awards."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "So sánh kép the more ... the more",
+      "added": 12,
+      "frames": [
+        "The more you read, the ____ you learn about {0}.",
+        "The more we practise, the ____ we understand {0}.",
+        "The more she studies, the ____ she knows about {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Not only ... but also",
+      "added": 12,
+      "frames": [
+        "She is not only talented ____ also {0}.",
+        "He is not only intelligent ____ also {0}.",
+        "Our teacher is not only experienced ____ also {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Give up + V-ing",
+      "added": 12,
+      "frames": [
+        "He gave up ____ {0}.",
+        "She is thinking of giving up ____ {0}.",
+        "I do not want to give up ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Either ... or",
+      "added": 12,
+      "frames": [
+        "You can either read {0} ____ ask for help.",
+        "We can either discuss {0} ____ postpone it.",
+        "She can either check {0} ____ call the office."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Little với danh từ không đếm được",
+      "added": 12,
+      "frames": [
+        "Very ____ {0} is available.",
+        "There is very ____ {0} at present.",
+        "We have very ____ {0} to work with."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Such ... that với cụm danh từ",
+      "added": 12,
+      "frames": [
+        "It was ____ a {0} that everyone complained.",
+        "This was ____ a {0} that we asked for a refund.",
+        "That was ____ a {0} that nobody returned."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "B2",
+      "topic": "Both ... and",
+      "added": 12,
+      "frames": [
+        "It requires both {0} ____ {1}.",
+        "We need both {0} ____ {1}.",
+        "She values both {0} ____ {1}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Đảo ngữ điều kiện quá khứ với Had",
+      "added": 13,
+      "frames": [
+        "____ I known about {0}, I would have acted.",
+        "____ she known about {0}, she would have objected.",
+        "____ we known about {0}, we would have waited."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Đảo ngữ điều kiện với Were",
+      "added": 13,
+      "frames": [
+        "____ she to accept {0}, we would celebrate.",
+        "____ I to accept {0}, I would need support.",
+        "____ he to accept {0}, things would change."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Đảo ngữ điều kiện với Should",
+      "added": 13,
+      "frames": [
+        "____ you need {0}, please call.",
+        "____ we require {0}, we will contact you.",
+        "____ they request {0}, let me know."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Đảo ngữ Never với hiện tại hoàn thành",
+      "added": 13,
+      "frames": [
+        "Never ____ I seen {0}.",
+        "Never ____ I encountered {0}.",
+        "Never ____ I witnessed {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Đảo ngữ Only after",
+      "added": 13,
+      "frames": [
+        "Only after reading {0} ____ she understand the truth.",
+        "Only after checking {0} ____ we understand the problem.",
+        "Only after seeing {0} ____ I understand the situation."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Hardly ... when",
+      "added": 13,
+      "frames": [
+        "Hardly had we entered {0} ____ the alarm rang.",
+        "Hardly had she left {0} ____ it began to rain.",
+        "Hardly had I reached {0} ____ the phone rang."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "No sooner ... than",
+      "added": 13,
+      "frames": [
+        "No sooner had I opened {0} ____ the phone rang.",
+        "No sooner had she read {0} ____ she called me.",
+        "No sooner had we checked {0} ____ they arrived."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Đảo ngữ Not until",
+      "added": 13,
+      "frames": [
+        "Not until she saw {0} ____ she understand.",
+        "Not until I read {0} ____ I realise the danger.",
+        "Not until we checked {0} ____ we notice the error."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Giả định bị động sau essential",
+      "added": 13,
+      "frames": [
+        "It is essential that {0} ____ checked.",
+        "It is vital that {0} ____ reviewed.",
+        "It is important that {0} ____ examined."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Giả định sau recommend",
+      "added": 13,
+      "frames": [
+        "We recommend that he ____ {0}.",
+        "They recommend that she ____ {0}.",
+        "I recommend that the panel ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Would rather về quá khứ",
+      "added": 13,
+      "frames": [
+        "I would rather you ____ checked {0} yesterday.",
+        "She would rather he ____ read {0} earlier.",
+        "We would rather they ____ reviewed {0} last week."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "It is high time + quá khứ đơn",
+      "added": 13,
+      "frames": [
+        "It is high time we ____ to {0}.",
+        "It is high time she ____ to {0}.",
+        "It is high time they ____ to {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Phân từ hoàn thành chủ động",
+      "added": 13,
+      "frames": [
+        "Having ____ {0}, she went home.",
+        "Having ____ {0}, we took a break.",
+        "Having ____ {0}, he sent an email."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Nguyên mẫu hoàn thành trong tường thuật",
+      "added": 12,
+      "frames": [
+        "He is said to have ____ {0}.",
+        "She is believed to have ____ {0}.",
+        "They are reported to have ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "All of whom và người",
+      "added": 12,
+      "frames": [
+        "We hired five {0}, all of ____ speak French.",
+        "I met six {0}, all of ____ live locally.",
+        "She interviewed ten {0}, all of ____ had experience."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Which thay cho cả mệnh đề",
+      "added": 12,
+      "frames": [
+        "The team {0}, ____ surprised us.",
+        "She {0}, ____ delighted the audience.",
+        "He {0}, ____ impressed everyone."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Provided that chỉ điều kiện",
+      "added": 12,
+      "frames": [
+        "You can borrow {0} provided that you ____ it.",
+        "You may use {0} provided that you ____ it today.",
+        "You can take {0} provided that you ____ it by Friday."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Unless và mệnh đề điều kiện",
+      "added": 12,
+      "frames": [
+        "____ you {0}, you cannot enter.",
+        "____ you {0}, they will not admit you.",
+        "____ you {0}, we cannot let you in."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "A number of và động từ số nhiều",
+      "added": 12,
+      "frames": [
+        "A number of {0} ____ reported problems.",
+        "A number of {0} ____ raised concerns.",
+        "A number of {0} ____ requested a review."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Nguyên mẫu hoàn thành bị động",
+      "added": 12,
+      "frames": [
+        "The bridge is thought to have ____ damaged in {0}.",
+        "The roof is said to have ____ damaged in {0}.",
+        "The road is believed to have ____ damaged in {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Danh động từ hoàn thành",
+      "added": 12,
+      "frames": [
+        "He admitted having ____ {0}.",
+        "She denied having ____ {0}.",
+        "They regretted having ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Phân từ phủ định chỉ nguyên nhân",
+      "added": 12,
+      "frames": [
+        "Not ____ {0}, she asked for help.",
+        "Not ____ {0}, I remained silent.",
+        "Not ____ {0}, he could not answer."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Hedging với seems that",
+      "added": 12,
+      "frames": [
+        "It ____ that {0}.",
+        "It now ____ that {0}.",
+        "It certainly ____ that {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "As if với giả định trái sự thật",
+      "added": 12,
+      "frames": [
+        "He is not {0}, but acts as if he ____.",
+        "He is not {0}, but speaks as if he ____.",
+        "He is not {0}, but behaves as if he ____."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C1",
+      "topic": "Accused, suspected, convicted of",
+      "added": 12,
+      "frames": [
+        "He was accused ____ {0}.",
+        "She was suspected ____ {0}.",
+        "They were convicted ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Much as: nhượng bộ trang trọng",
+      "added": 13,
+      "frames": [
+        "Much ____ I respect {0}, I must disagree.",
+        "Much ____ she admires {0}, she has doubts.",
+        "Much ____ we value {0}, we cannot agree."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Try as ... might",
+      "added": 13,
+      "frames": [
+        "Try ____ he might, he could not solve {0}.",
+        "Try ____ she might, she could not explain {0}.",
+        "Try ____ we might, we could not resolve {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Be that as it may",
+      "added": 13,
+      "frames": [
+        "____ that as it may, {0} must continue.",
+        "____ that as it may, {0} remains important.",
+        "____ that as it may, {0} needs attention."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "If need be trong văn phong trang trọng",
+      "added": 13,
+      "frames": [
+        "If need ____, we can postpone {0}.",
+        "We can cancel {0}, if need ____.",
+        "If need ____, she will reschedule {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "But for và điều kiện ngầm",
+      "added": 13,
+      "frames": [
+        "____ for {0}, we would have failed.",
+        "____ for {0}, I would have given up.",
+        "____ for {0}, they would have lost."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Had it not been for",
+      "added": 13,
+      "frames": [
+        "Had it not been ____ {0}, we would have failed.",
+        "Had it not been ____ {0}, I would have quit.",
+        "Had it not been ____ {0}, she would have lost."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Đảo ngữ so + tính từ",
+      "added": 13,
+      "frames": [
+        "So convincing ____ {0} that nobody objected.",
+        "So persuasive ____ {0} that everyone agreed.",
+        "So compelling ____ {0} that the panel reconsidered."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Đảo ngữ such + be",
+      "added": 13,
+      "frames": [
+        "Such ____ {0} that we could not continue.",
+        "Such ____ {0} that the event was cancelled.",
+        "Such ____ {0} that everyone left."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Under no circumstances và đảo ngữ",
+      "added": 13,
+      "frames": [
+        "Under no circumstances ____ you reveal {0}.",
+        "Under no circumstances ____ we disclose {0}.",
+        "Under no circumstances ____ they share {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Little did ... know",
+      "added": 13,
+      "frames": [
+        "Little ____ she know about {0}.",
+        "Little ____ I know about {0} at the time.",
+        "Little ____ we know about {0} back then."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "On no account và đảo ngữ",
+      "added": 13,
+      "frames": [
+        "On no account ____ you ignore {0}.",
+        "On no account ____ we overlook {0}.",
+        "On no account ____ they disregard {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Whatever trong mệnh đề nhượng bộ",
+      "added": 13,
+      "frames": [
+        "____ happens to {0}, we must remain calm.",
+        "____ happens to {0}, I will support you.",
+        "____ happens to {0}, the work must continue."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Whenever và mệnh đề thời gian",
+      "added": 13,
+      "frames": [
+        "____ you need {0}, contact me.",
+        "____ she requires {0}, we respond.",
+        "____ they request {0}, the team helps."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Cấu trúc tuyệt đối Weather permitting",
+      "added": 12,
+      "frames": [
+        "Weather ____, we can {0}.",
+        "Weather ____, they will {0}.",
+        "Weather ____, she will {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Giới từ trang trọng + which",
+      "added": 12,
+      "frames": [
+        "The system through ____ {0} needs revision.",
+        "The process by ____ {0} is transparent.",
+        "The framework within ____ {0} has changed."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Quan hệ bộ phận với whom",
+      "added": 12,
+      "frames": [
+        "The panel had six {0}, three of ____ objected.",
+        "We consulted ten {0}, five of ____ agreed.",
+        "She met eight {0}, two of ____ had concerns."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Nhượng bộ tính từ + as",
+      "added": 12,
+      "frames": [
+        "Talented ____ {0} is, the role may be too demanding.",
+        "Young ____ {0} is, we respect the decision.",
+        "Experienced ____ {0} is, mistakes are possible."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Phép thế mệnh đề với so",
+      "added": 12,
+      "frames": [
+        "Will they {0}? I hope ____.",
+        "Will we {0}? I expect ____.",
+        "Will she {0}? I assume ____."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Tỉnh lược động từ với so",
+      "added": 12,
+      "frames": [
+        "She will {0}, and so ____ I.",
+        "They will {0}, and so ____ I.",
+        "He will {0}, and so ____ I."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Lest và giả định đề phòng",
+      "added": 12,
+      "frames": [
+        "She spoke softly lest she ____ {0}.",
+        "He whispered lest he ____ {0}.",
+        "We lowered our voices lest we ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "With a view to + V-ing",
+      "added": 12,
+      "frames": [
+        "The rules were revised with a view to ____ {0}.",
+        "We changed the policy with a view to ____ {0}.",
+        "She proposed reforms with a view to ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Insofar as trong mệnh đề giới hạn",
+      "added": 12,
+      "frames": [
+        "We support the plan insofar ____ it protects {0}.",
+        "The proposal works insofar ____ it improves {0}.",
+        "This is acceptable insofar ____ it promotes {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "By no means và cụm phủ định",
+      "added": 12,
+      "frames": [
+        "The outcome is by no ____ {0}.",
+        "The result is by no ____ {0}.",
+        "Success is by no ____ {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "Nguyên mẫu hoàn thành sau first",
+      "added": 12,
+      "frames": [
+        "She was the first to ____ completed {0}.",
+        "He was the first to ____ finished {0}.",
+        "They were the first to ____ submitted {0}."
+      ],
+      "contexts": 5
+    },
+    {
+      "level": "C2",
+      "topic": "For fear of + V-ing",
+      "added": 12,
+      "frames": [
+        "She said nothing for fear of ____ {0}.",
+        "He kept quiet for fear of ____ {0}.",
+        "They avoided conflict for fear of ____ {0}."
+      ],
+      "contexts": 5
+    }
+  ]
+}

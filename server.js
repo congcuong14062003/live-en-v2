@@ -5,12 +5,15 @@ const path = require('node:path');
 const os = require('node:os');
 const { stats } = require('./bank');
 const { createQuiz } = require('./quiz');
+const { createTikTokChat } = require('./tiktok');
 const PORT = Number(process.env.PORT || 8096);
 const HOST = process.env.QUIZ_HOST === '0.0.0.0' ? '0.0.0.0' : '127.0.0.1';
 const quiz = createQuiz();
 const voices = new Map(require('./data/voice-manifest.json').entries.map(entry => [entry.id, entry]));
 quiz.control({ action: 'start' });
 const clients = new Set();
+const chat = createTikTokChat({ receiveComment: quiz.receiveComment, onChange: broadcast });
+function snapshot() { return { ...quiz.snapshot(), chat: chat.snapshot() }; }
 const assets = new Map([
   ['/admin.html', 'text/html; charset=utf-8'], ['/live.html', 'text/html; charset=utf-8'],
   ['/admin.js', 'text/javascript; charset=utf-8'], ['/live.js', 'text/javascript; charset=utf-8'],
@@ -26,8 +29,10 @@ function json(res, code, value) {
   res.end(JSON.stringify(value));
 }
 function broadcast() {
-  const data = `data: ${JSON.stringify(quiz.snapshot())}\n\n`;
-  for (const res of clients) if (!res.destroyed) res.write(data); else clients.delete(res);
+  const data = `data: ${JSON.stringify(snapshot())}\n\n`;
+  for (const res of clients) {
+    try { if (!res.destroyed) res.write(data); else clients.delete(res); } catch { clients.delete(res); }
+  }
 }
 function isLoopback(address) {
   return ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(address);
@@ -49,10 +54,10 @@ const server = http.createServer((req, res) => {
   }
   if (req.method === 'GET' && url.pathname === '/events') {
     res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive' });
-    clients.add(res); res.write(`data: ${JSON.stringify(quiz.snapshot())}\n\n`);
+    clients.add(res); res.write(`data: ${JSON.stringify(snapshot())}\n\n`);
     res.on('close', () => clients.delete(res)); return;
   }
-  if (req.method === 'GET' && url.pathname === '/state') return json(res, 200, quiz.snapshot());
+  if (req.method === 'GET' && url.pathname === '/state') return json(res, 200, snapshot());
   if (req.method === 'GET' && url.pathname === '/bank-stats') return json(res, 200, stats);
   if (req.method === 'POST' && url.pathname === '/control') {
     if (req.headers.origin && req.headers.origin !== `http://${req.headers.host}`) return json(res, 403, { error: 'Origin không hợp lệ.' });
@@ -61,9 +66,10 @@ const server = http.createServer((req, res) => {
     req.on('end', () => {
       if (oversized) return;
       let input; try { input = JSON.parse(body); } catch { return json(res, 400, { error: 'JSON không hợp lệ.' }); }
-      const error = quiz.control(input);
+      const error = input?.action === 'connect-chat' ? chat.connect(input.username)
+        : input?.action === 'disconnect-chat' ? (chat.disconnect(), null) : quiz.control(input);
       if (error) return json(res, 400, { error });
-      broadcast(); json(res, 200, quiz.snapshot());
+      broadcast(); json(res, 200, snapshot());
     }); return;
   }
   if (req.method !== 'GET') return json(res, 405, { error: 'Method not allowed' });
@@ -74,6 +80,7 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, { 'Content-Type': assets.get(file), 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }); res.end(bytes);
   });
 });
+server.on('close', () => chat.disconnect(false));
 if (require.main === module) {
   const timer = setInterval(broadcast, 200);
   server.on('close', () => clearInterval(timer));
@@ -90,4 +97,4 @@ if (require.main === module) {
     }
   });
 }
-module.exports = { server, quiz };
+module.exports = { server, quiz, chat, snapshot };
